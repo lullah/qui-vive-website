@@ -44,8 +44,8 @@ button{font:inherit}
 .social{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--wine);border-bottom:1px solid #b9a4a5;padding-bottom:8px}
 .video-heading{display:flex;justify-content:space-between;margin:70px 0 14px;padding-bottom:12px;border-bottom:1px solid #cfc5b9;color:var(--wine);font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .video-heading span:last-child{color:#82776d}
-.video-frame,.trailer-frame{position:relative;aspect-ratio:16/9;background:#171615}
-.video-frame iframe,.trailer-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-frame{position:relative;aspect-ratio:16/9;background:#171615}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .quote{position:relative;min-height:680px;display:flex;align-items:center;color:#fff;background:#191919;overflow:hidden}
 .quote-bg{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.83) 0%,rgba(10,10,10,.68) 50%,rgba(10,10,10,.18) 100%),url("public/images/memorial-background.jpg") center 48%/cover no-repeat;filter:grayscale(1)}
 .quote-inner{position:relative;z-index:1;width:min(790px,78%);padding:85px var(--gutter)}
@@ -56,14 +56,13 @@ button{font:inherit}
 .quote-copy{max-width:630px;color:#e0ddd7;font-size:15px;line-height:1.8;margin:0}
 .films{background:#f8f6f1}
 .film-layout{display:grid;grid-template-columns:minmax(260px,.8fr) 1.2fr;gap:10%;align-items:center;margin:52px 0 64px}
-.poster-wrap{background:#e8e3da;padding:22px;display:flex;justify-content:center;align-items:center}
+.poster-wrap{display:flex;justify-content:center;align-items:center}
 .poster-wrap img{display:block;width:min(100%,390px);height:auto;max-height:610px;object-fit:contain;box-shadow:0 18px 45px rgba(0,0,0,.13)}
 .film-copy{max-width:610px}
 .film-copy h2{color:var(--ink);font-size:clamp(54px,7vw,96px);margin:0 0 16px}
 .period{color:var(--orange)}
 .film-meta{font-size:11px;font-weight:700;letter-spacing:.06em;color:#5d5750;margin:0 0 22px}
 .film-copy>p:not(.eyebrow):not(.film-meta){color:#625d56;margin:0 0 30px}
-.trailer-frame{max-width:100%}
 .about{background:#1b1a18;color:var(--paper);padding-bottom:90px}
 .about .section-top{color:#b9b2a9}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start;margin:48px 0 70px}
@@ -140,18 +139,15 @@ body{background:#fff;color:#111}
 /* Preserved project imagery, credits and supporting details */
 .actions article img{display:block;width:100%;aspect-ratio:1.75;object-fit:cover;filter:grayscale(1);margin-bottom:20px}
 .actions h3{margin-top:0}
-.miz-identity img,.collection-frame img,.film-still,.film-poster{filter:grayscale(1)}
+.miz-identity img,.collection-frame img,.film-poster{filter:grayscale(1)}
 .miz-format{margin:0 0 20px;color:#666;font-size:13px;line-height:1.7}
 .collection-frame{position:relative;aspect-ratio:1.9;margin:52px 0 0;overflow:hidden;background:#111}
 .collection-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .collection-frame figcaption{position:absolute;right:0;bottom:0;left:0;padding:30px 18px 14px;display:flex;justify-content:space-between;gap:16px;align-items:end;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.78));font-size:10px;letter-spacing:.07em;text-transform:uppercase}
 .collection-frame figcaption span:last-child{font-size:9px;color:#ddd;text-align:right}
-.poster-wrap{min-height:440px;position:relative;overflow:hidden;background:#111}
-.poster-wrap .film-still{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;filter:grayscale(1) brightness(.55);box-shadow:none}
-.poster-wrap .film-poster{position:relative;z-index:1;width:min(60%,350px);max-height:610px;object-fit:contain;filter:grayscale(1);border:1px solid rgba(255,255,255,.25);box-shadow:0 18px 45px rgba(0,0,0,.35)}
+.poster-wrap .film-poster{width:min(100%,390px);max-height:610px;object-fit:contain;filter:grayscale(1);box-shadow:0 18px 45px rgba(0,0,0,.13)}
 .other-initiatives{margin-top:38px;padding-top:18px;border-top:1px solid #ccc;display:flex;justify-content:space-between;gap:18px;color:#555;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .other-initiatives span:last-child{color:#777;font-weight:400}
-.specific-donation{margin:16px 0 0;color:#555;font-size:12px}
 .support .section-top{margin:0 0 24px;color:#555}
 .footer-logo{width:220px}
 .footer-main{grid-template-columns:250px 1fr auto}
@@ -166,8 +162,7 @@ html[dir=rtl] .collection-frame figcaption span:last-child{text-align:left}
   .collection-frame{aspect-ratio:1.45;margin-top:36px}
   .collection-frame figcaption{align-items:start;flex-direction:column;gap:5px}
   .collection-frame figcaption span:last-child{text-align:left}
-  .poster-wrap{min-height:350px}
-  .poster-wrap .film-poster{width:min(65%,300px)}
+  .poster-wrap .film-poster{width:min(100%,330px)}
   .other-initiatives{flex-direction:column;gap:7px}
   .footer-logo{width:200px}
   .footer-main{grid-template-columns:1fr}
