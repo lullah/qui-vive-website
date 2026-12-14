@@ -1,109 +1,156 @@
 <!doctype html>
 <html lang="fr" dir="ltr">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#111111" />
-    <meta name="description" content="QUI VIVE est une association culturelle et philanthropique qui soutient des projets éveillant les consciences." />
-    <title>QUI VIVE — Éveille les consciences</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main" data-t="skip">Aller au contenu</a>
-    <header class="site-header">
-      <a class="wordmark" href="#home" aria-label="QUI VIVE, accueil"><img src="public/images/qui-vive-logo.png" alt="QUI VIVE" /></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" data-t="menu">Menu</button>
-      <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
-        <a href="#association" data-t="navAssociation">L’association</a>
-        <a href="#mizrahim" data-t="navMizrahim">MIZRAHIM</a>
-        <a href="#projects" data-t="navProjects">Nos projets</a>
-        <a href="#support" data-t="navSupport">Nous soutenir</a>
-        <a href="#contact" data-t="navContact">Contact</a>
-      </nav>
-      <div class="languages" aria-label="Choisir la langue">
-        <button type="button" data-lang="fr" aria-pressed="true">FR</button><span>/</span>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button><span>/</span>
-        <button type="button" data-lang="he" aria-pressed="false">HE</button>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="QUI VIVE — Association culturelle et philanthropique. Des récits à faire entendre, des mémoires à transmettre.">
+  <title>QUI VIVE — Culture, mémoire, transmission</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="skip">Aller au contenu</a>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="QUI VIVE — accueil"><img src="public/images/qui-vive-logo-refonte.png" alt="QUI VIVE"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" data-t="menu">Menu</button>
+    <nav id="nav" class="nav" aria-label="Navigation principale">
+      <a href="#association" data-t="navAbout">L’association</a>
+      <a href="#mizrahim" data-t="navMiz">MIZRAHIM</a>
+      <a href="#films" data-t="navFilms">Looking for Yotam</a>
+      <a href="#support" data-t="navSupport">Nous soutenir</a>
+      <a href="#contact" data-t="navContact">Contact</a>
+    </nav>
+    <div class="langs" aria-label="Langue">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button><span>/</span>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button><span>/</span>
+      <button type="button" data-lang="he" aria-pressed="false">HE</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="eyebrow" data-t="heroEyebrow">Association culturelle &amp; philanthropique</p>
+        <h1 data-t="heroTitle">Éveiller les consciences<br>par la culture.</h1>
+        <p class="hero-lead" data-t="heroLead">Des récits à faire entendre. Des mémoires à transmettre. Des projets pour ouvrir le dialogue.</p>
+        <a class="arrow-link light-link" href="#association"><span data-t="discover">Découvrir QUI VIVE</span><b>↘</b></a>
       </div>
-    </header>
+      <div class="hero-mark">
+        <img src="public/images/qui-vive-logo-refonte.png" alt="Signature manuscrite QUI VIVE">
+        <span data-t="heroCaption">Culture · Mémoire · Dialogue</span>
+      </div>
+      <div class="hero-foot"><span>QUI VIVE</span><span data-t="heroFoot">Une association qui agit par la culture</span></div>
+    </section>
 
-    <main id="main">
-      <section class="hero association-hero" id="home">
-        <div class="hero-copy">
-          <p class="eyebrow" data-t="heroEyebrow">Association culturelle & philanthropique</p>
-          <h1>QUI-VIVE</h1>
-          <p class="hero-claim" data-t="heroClaim">La culture pour éveiller les consciences.</p>
-          <p class="hero-intro" data-t="heroIntro">Des récits à faire entendre, des mémoires à transmettre. QUI VIVE fait vivre des projets culturels et documentaires qui ouvrent le dialogue.</p>
-          <a class="button button-light" href="#association"><span data-t="heroLink">Découvrir l’association</span><span aria-hidden="true">↘</span></a>
+    <section class="about section" id="association">
+      <div class="section-top"><span class="index">01</span><span data-t="aboutLabel">L’association</span></div>
+      <div class="about-grid">
+        <h2 data-t="aboutTitle">Une association<br>qui agit par la culture.</h2>
+        <div class="about-copy">
+          <p class="lead" data-t="aboutLead">QUI VIVE soutient des projets artistiques, culturels et documentaires qui éveillent les consciences et favorisent la transmission.</p>
+          <p data-t="aboutText">L’association agit contre l’antisémitisme, les racismes, la haine et la désinformation. Elle favorise la connaissance du judaïsme, de son histoire et de ses enjeux contemporains, et accompagne artistes, auteurs, journalistes et réalisateurs.</p>
         </div>
-        <figure class="hero-art association-art">
-          <span class="art-index" aria-hidden="true">QUI · VIVE</span>
-          <img class="hero-art-logo" src="public/images/qui-vive-logo.png" alt="" />
-          <div class="art-title" data-t="heroArtTitle">RESTER<br />EN ÉVEIL</div>
-          <div class="art-caption"><span data-t="artLabel">QUI VIVE · Association</span><span data-t="artPending">Culture · Mémoire · Dialogue</span></div>
-        </figure>
-        <div class="hero-bottom"><span data-t="heroBottom">Culture · mémoire · dialogue</span><span>PARIS · QUI VIVE</span></div>
-      </section>
+      </div>
+      <div class="actions">
+        <article><img src="public/images/qui-vive-rencontres.jpg" alt="Rencontre autour d’un livre"><h3 data-t="meetings">Rencontres</h3><p data-t="meetingsText">Présentations et signatures d’ouvrages en lien avec les missions de l’association.</p></article>
+        <article><img src="public/images/qui-vive-debats.jpg" alt="Public assistant à un échange"><h3 data-t="debates">Débats</h3><p data-t="debatesText">Échanges autour du judaïsme en France et de ses enjeux contemporains.</p></article>
+        <article><img src="public/images/qui-vive-expositions.jpg" alt="Visiteurs dans une exposition photographique"><h3 data-t="exhibitions">Expositions</h3><p data-t="exhibitionsText">Soutien aux artistes dont le travail sensibilise et nourrit la réflexion.</p></article>
+        <article><img src="public/images/qui-vive-projections.jpg" alt="Salle de cinéma avant une projection"><h3 data-t="screenings">Projections</h3><p data-t="screeningsText">Projections de films et de documentaires soutenus par l’association.</p></article>
+      </div>
+    </section>
 
-      <section class="association section-wrap" id="association">
-        <div class="association-intro">
-          <div class="section-kicker"><span>01</span><span data-t="associationLabel">L’association</span></div>
-          <h2 data-t="associationTitle">Une association<br />qui agit par la culture.</h2>
-          <div class="association-copy">
-            <p data-t="associationBody">Association à but non lucratif d’intérêt général à caractère culturel et philanthropique, QUI VIVE soutient des projets artistiques, culturels et documentaires. Elle agit contre l’antisémitisme, les racismes, la haine et la désinformation, et favorise la connaissance du judaïsme, de son histoire et de ses enjeux contemporains.</p>
-            <p data-t="associationRole">QUI VIVE accompagne des artistes, auteurs, journalistes et réalisateurs, et organise des rencontres qui éveillent les consciences et favorisent la transmission.</p>
+    <section class="quote">
+      <div class="quote-bg" role="img" aria-label="Monolithes de béton du Mémorial aux Juifs assassinés d’Europe à Berlin"></div>
+      <div class="quote-inner">
+        <p class="quote-kicker" data-t="quoteKicker">Une conviction</p>
+        <blockquote data-t="quote">« L’indifférence, après tout, est plus dangereuse que la colère et la haine. »</blockquote>
+        <p class="attribution" data-t="quoteAttribution">— Elie Wiesel, « Les périls de l’indifférence » (1999)</p>
+        <span class="orange-rule"></span>
+        <p class="quote-copy" data-t="quoteCopy">Cette citation met en lumière l’importance de l’engagement, de la mémoire et de la justice, des valeurs que QUI VIVE défend. Elle appelle à l’action contre l’indifférence face à la souffrance et à l’injustice.</p>
+      </div>
+    </section>
+
+    <section class="mizrahim section" id="mizrahim">
+      <div class="section-top"><span class="index">02</span><span data-t="featured">Le projet phare de QUI VIVE</span></div>
+      <div class="miz-identity">
+        <img src="public/images/mizrahim-identity.jpg" alt="MIZRAHIM — Une collection audiovisuelle. 1948–1975 : la fin des Juifs du monde arabe. Ils ont vécu l’exil. Ils le racontent. Nous les filmons.">
+      </div>
+      <div class="miz-content">
+        <div class="miz-statement">
+          <p class="eyebrow burgundy" data-t="collection">Collection audiovisuelle</p>
+          <h2 data-t="mizHeading">Faire entendre<br>les voix de l’exil.</h2>
+        </div>
+        <div class="miz-description">
+          <p class="lead" data-t="mizLead">Une collection audiovisuelle consacrée à l’exil des Juifs des pays du monde arabe, entre 1948 et 1975.</p>
+          <p data-t="mizBody">À travers des entretiens filmés, MIZRAHIM recueille les récits, les souvenirs et les traces d’une vie avant le départ. Une œuvre de mémoire et de transmission portée par QUI VIVE.</p>
+          <p class="miz-format" data-t="mizFormat">Chaque témoignage existe en entretien intégral, destiné à la conservation et à la recherche, et en film court, pensé pour le public et les générations futures.</p>
+          <div class="link-row">
+            <a class="arrow-link dark-link" href="https://mizrahim.org/#temoins" target="_blank" rel="noopener noreferrer"><span data-t="visitSite">Visiter le site MIZRAHIM</span><b>↗</b></a>
+            <a class="social" href="https://www.instagram.com/mizrahim.films/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            <a class="social" href="https://www.facebook.com/share/18oPddSynN/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
           </div>
         </div>
-        <div class="action-grid">
-          <article><img src="public/images/qui-vive-rencontres.jpg" alt="Rencontre autour d’un livre" /><span class="action-number">01</span><h3 data-t="meetings">Rencontres</h3><p data-t="meetingsBody">Présentations et signatures d’ouvrages en lien avec les missions de l’association.</p></article>
-          <article><img src="public/images/qui-vive-debats.jpg" alt="Public assistant à un échange" /><span class="action-number">02</span><h3 data-t="debates">Débats</h3><p data-t="debatesBody">Échanges autour du judaïsme en France et de ses enjeux contemporains.</p></article>
-          <article><img src="public/images/qui-vive-expositions.jpg" alt="Visiteurs dans une exposition photographique" /><span class="action-number">03</span><h3 data-t="exhibitions">Expositions</h3><p data-t="exhibitionsBody">Soutien aux artistes dont le travail sensibilise et nourrit la réflexion.</p></article>
-          <article><img src="public/images/qui-vive-projections.jpg" alt="Salle de cinéma avant une projection" /><span class="action-number">04</span><h3 data-t="screenings">Projections</h3><p data-t="screeningsBody">Projections de films et de documentaires soutenus par l’association.</p></article>
+      </div>
+      <figure class="collection-frame" id="mizrahim-visual">
+        <img src="public/images/mizrahim-preview.jpg" alt="Photographie d’archive de la collection MIZRAHIM, Le grand déracinement">
+        <figcaption><span data-t="collectionVisual">MIZRAHIM · Le grand déracinement</span><span data-t="collectionCredit">Visuel issu de mizrahim.org · © Nat Films</span></figcaption>
+      </figure>
+      <div class="video-heading"><span data-t="videoLabel">Découvrir le projet</span><span>08:00</span></div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube-nocookie.com/embed/qRQ7utdMOIg" title="Présentation du projet MIZRAHIM — 8 minutes" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section class="films section" id="films">
+      <div class="section-top"><span class="index">03</span><span data-t="filmsLabel">Autre réalisation soutenue par QUI VIVE</span></div>
+      <div class="film-layout">
+        <div class="poster-wrap">
+          <img class="film-still" src="public/images/looking-for-yotam-still.jpg" alt="Yotam Haim portant un casque audio dans un studio de musique">
+          <img class="film-poster" src="public/images/looking-for-yotam-poster.jpg" alt="Affiche du documentaire Looking for Yotam, un film de Georges Benayoun">
         </div>
-      </section>
-
-      <section class="mizrahim section-wrap" id="mizrahim">
-        <div class="section-kicker"><span>02</span><span data-t="mizSectionLabel">Le projet phare de QUI VIVE</span></div>
-        <div class="mizrahim-grid">
-          <div class="mizrahim-heading"><p class="eyebrow" data-t="featuredLabel">Collection documentaire</p><h2>MIZRAHIM<span class="hero-period">.</span></h2></div>
-          <div class="mizrahim-copy" id="mizrahim-details">
-            <p class="lead" data-t="mizLead">Une collection audiovisuelle consacrée à l’exil des Juifs des pays arabo-musulmans, principalement entre 1948 et 1975.</p>
-            <p data-t="mizBody">À travers des entretiens filmés avec les derniers témoins directs, MIZRAHIM recueille récits, souvenirs et traces de la vie avant le départ. QUI VIVE porte cette collection de mémoire et de transmission.</p>
-            <p class="miz-format" data-t="mizFormat">Chaque témoignage existe en entretien intégral, destiné à la conservation et à la recherche, et en film court, pensé pour le public et les générations futures.</p>
-            <a class="text-link" href="https://mizrahim.org/#temoins" target="_blank" rel="noreferrer"><span data-t="mizButton">Découvrir MIZRAHIM</span><span aria-hidden="true">↗</span></a>
-          </div>
+        <div class="film-copy">
+          <p class="eyebrow" data-t="projectSecondary">Long métrage documentaire · achevé en 2025</p>
+          <h2>Looking<br>for Yotam<span class="period">.</span></h2>
+          <p class="film-meta" data-t="filmMeta">Un film de Georges Benayoun · 82 min</p>
+          <p data-t="filmSynopsis">Le film retrace le parcours de Yotam Haim, jeune musicien israélien enlevé par le Hamas le 7 octobre 2023. À travers les témoignages de ses proches, il raconte sa captivité, son évasion avec deux autres otages et sa mort, tué par erreur par des soldats israéliens.</p>
+          <a class="arrow-link dark-link" href="https://youtu.be/BSQG49QWxf4" target="_blank" rel="noopener noreferrer"><span data-t="trailer">Voir la bande-annonce</span><b>↗</b></a>
         </div>
-        <div class="collection-frame" id="mizrahim-visual">
-          <img src="public/images/mizrahim-preview.jpg" alt="Photographie d’archive présentée sur le site MIZRAHIM, avec le titre Le grand déracinement" />
-          <span class="frame-note" data-t="collectionVisual">MIZRAHIM · Le grand déracinement</span>
-        </div>
-        <p class="collection-credit" data-t="collectionCredit">QUI VIVE est l’association qui porte cette collection.</p>
-      </section>
+      </div>
+      <div class="trailer-frame">
+        <iframe src="https://www.youtube-nocookie.com/embed/BSQG49QWxf4" title="Bande-annonce de Looking for Yotam" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="other-initiatives"><span data-t="otherProjectsLabel">Initiatives culturelles et documentaires</span><span data-t="otherProjectsPending">Autres projets à présenter</span></div>
+    </section>
 
-      <section class="projects section-wrap" id="projects">
-        <div class="section-kicker"><span>03</span><span data-t="projectsLabel">Autres projets</span></div>
-        <div class="projects-heading"><h2 data-t="projectsTitle">D’autres récits<br />à faire circuler.</h2><p data-t="projectsIntro">Découvrez les autres projets et initiatives de l’association.</p></div>
-        <article class="yotam-card">
-          <figure class="yotam-image"><img class="yotam-still" src="public/images/looking-for-yotam-still.jpg" alt="Yotam Haim portant un casque audio dans un studio de musique" /><img class="yotam-poster" src="public/images/looking-for-yotam-poster.jpg" alt="Affiche du film Looking for Yotam, réalisé par Georges Benayoun" /></figure>
-          <div class="yotam-copy"><span class="eyebrow" data-t="projectSecondary">Long métrage documentaire · achevé en 2025</span><h3>Looking for Yotam</h3><p class="yotam-meta" data-t="yotamFacts">82 min · Réalisation : Georges Benayoun</p><p data-t="yotamSynopsis">Le film retrace le parcours de Yotam Haim, jeune musicien israélien enlevé par le Hamas le 7 octobre 2023. À partir des témoignages de ses proches, il raconte sa captivité, son évasion avec deux autres otages et sa mort, tué par erreur par des soldats israéliens.</p></div>
-          <span class="yotam-number" aria-hidden="true">02</span>
-        </article>
-        <div class="other-initiatives"><span data-t="otherProjectsLabel">Initiatives culturelles et documentaires</span><span data-t="otherProjectsPending">Autres projets à présenter</span></div>
-      </section>
+    <section class="support" id="support">
+      <div>
+        <p class="section-top"><span class="index">04</span><span data-t="supportKicker">Soutenir QUI VIVE</span></p>
+        <h2 data-t="supportTitle">Faire vivre<br>les projets.</h2>
+      </div>
+      <div class="support-copy">
+        <p data-t="supportText">Votre soutien contribue aux actions de l’association et à la réalisation de projets culturels et documentaires.</p>
+        <a class="arrow-link light-link" href="https://www.helloasso.com/associations/qui-vive-association" target="_blank" rel="noopener noreferrer"><span data-t="donate">Faire un don à QUI VIVE</span><b>↗</b></a>
+        <p class="specific-donation" data-t="specificDonation">Soutenir MIZRAHIM : modalités à confirmer.</p>
+      </div>
+    </section>
+  </main>
 
-      <section class="support" id="support">
-        <div class="support-copy"><div class="section-kicker"><span>04</span><span data-t="supportLabel">Soutenir QUI VIVE</span></div><h2 data-t="supportTitle">Faire vivre<br />les projets.</h2><p data-t="supportBody">Les dons contribuent aux actions de l’association et à ses projets. Les modalités de soutien dédiées à MIZRAHIM restent à préciser.</p></div>
-        <div class="support-actions"><a href="https://www.helloasso.com/associations/qui-vive-association" class="button button-light"><span data-t="generalDonation">Faire un don à QUI VIVE</span><span aria-hidden="true">↗</span></a><p data-t="specificDonation">Soutenir MIZRAHIM : modalités à confirmer.</p></div>
-      </section>
-    </main>
-
-    <footer class="site-footer" id="contact">
-      <div class="footer-top"><a class="wordmark footer-mark" href="#home" aria-label="QUI VIVE, accueil"><img src="public/images/qui-vive-logo.png" alt="QUI VIVE" /></a><p data-t="footerLine">QUI VIVE · Association culturelle et philanthropique</p><a class="footer-contact" href="mailto:quivive.association@gmail.com">quivive.association@gmail.com <span aria-hidden="true">↗</span></a></div>
-      <div class="footer-bottom"><div><strong data-t="contactLabel">Contact</strong><span>53 rue Saint-Maur</span><span>75011 Paris</span><span>RNA W751252691</span></div><div><strong data-t="followLabel">Réseaux sociaux</strong><span data-t="linksPending">Liens à confirmer</span></div><div><strong data-t="legalLabel">Informations</strong><span data-t="legalPending">Mentions légales à actualiser</span></div><span class="copyright">© QUI VIVE</span></div>
-    </footer>
-  </body>
+  <footer class="footer" id="contact">
+    <div class="footer-main">
+      <a class="footer-logo" href="#home"><img src="public/images/qui-vive-logo-refonte.png" alt="QUI VIVE"></a>
+      <p data-t="footerText">Culture · Mémoire · Dialogue</p>
+      <a href="mailto:quivive.association@gmail.com">quivive.association@gmail.com ↗</a>
+    </div>
+    <div class="footer-bottom">
+      <div><strong data-t="contactLabel">Contact</strong><span>53 rue Saint-Maur · 75011 Paris · RNA W751252691</span></div>
+      <div><strong data-t="followLabel">Réseaux sociaux</strong><span data-t="linksPending">Liens à confirmer</span></div>
+      <div><strong data-t="legalLabel">Informations</strong><span data-t="legalPending">Mentions légales à actualiser</span></div>
+      <span class="copyright">© QUI VIVE</span>
+    </div>
+  </footer>
+</body>
 </html>
